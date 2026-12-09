@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this simulation suite, dataset, or preprint in your research, please cite it as below."
+title: "Physics-Based Thermal and Lifecycle Optimization of Graphene-Ceramic Heat Spreaders for High-Density LLM GPU Clusters"
+type: software
+authors:
+  - family-names: "Özköse"
+    given-names: "Batuhan"
+    orcid: "https://orcid.org/0009-0007-5194-2697"
+    affiliation: "Department of Electrical and Electronics Engineering, Hasan Kalyoncu University, Gaziantep, Türkiye"
+repository-code: "https://github.com/batuhanozkose/llm-cluster-thermal-optimization"
+url: "https://github.com/batuhanozkose/llm-cluster-thermal-optimization"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - thermal management
+  - LLM GPU clusters
+  - graphene-ceramic composites
+  - heat spreader optimization
+  - anisotropic heat conduction
+  - finite-volume method
+  - direct-to-chip liquid cooling
+  - Green AI
+  - PUE
+  - WUE
+abstract: >-
+  A reproducible physics-based simulation and lifecycle optimization suite
+  evaluating five GPU heat spreader candidates (Al, Cu, aligned graphene-AlN/h-BN
+  ceramic composite, copper-water vapor chamber, and CVD synthetic diamond) on
+  NVIDIA H100/Blackwell-class direct-to-chip liquid-cooled AI clusters. Combines
+  anisotropic percolation and Umklapp k(T) material modeling, exact orthotropic
+  Fourier-Bessel spreading resistance, a nonlinear 2D axisymmetric finite-volume
+  PDE solver, ASHRAE cooling-plant PUE/WUE/carbon lifecycle economics, and
+  10,000-sample Monte Carlo sensitivity analysis.

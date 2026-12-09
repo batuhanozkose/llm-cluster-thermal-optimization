@@ -1,0 +1,96 @@
+{
+  "monte_carlo": {
+    "n_samples": 10000,
+    "seed": 42,
+    "x_max_mm": 3.0,
+    "x_opt_unc_mean_mm": 1.7651628949089289,
+    "x_opt_unc_std_mm": 0.5250063509372536,
+    "x_opt_unc_median_mm": 1.8044158670238384,
+    "x_opt_unc_p05_mm": 0.8488041692211692,
+    "x_opt_unc_p95_mm": 2.557475059194037,
+    "prob_hit_xmax_constraint": 0.0007,
+    "prob_hit_2mm_ihs_constraint": 0.3629,
+    "prob_cu_hit_xmax_constraint": 0.9971,
+    "prob_positive_cost_savings_vs_cu": 0.7566,
+    "savings_vs_cu_mean_usd": 81.42749924113377,
+    "savings_vs_cu_std_usd": 152.8381060070617,
+    "savings_vs_cu_p05_usd": -30.64273628756768,
+    "savings_vs_cu_p95_usd": 272.73943919838115,
+    "tmax_gr_mean_c": 83.67944738599286,
+    "tmax_gr_std_c": 5.49816490272034,
+    "tmax_cu_mean_c": 89.94647502998406,
+    "delta_tmax_mean_c": 6.2670276439912085,
+    "spearman_x_opt": {
+      "Electricity Price ($/kWh)": 0.29530821726118,
+      "Gr-Ceramic Cost ($/cm\u00b3)": -0.23892790106027917,
+      "Hotspot Flux (W/cm\u00b2)": 0.7385929219457134,
+      "Coolant / Ambient Temp (\u00b0C)": 0.4469429664426629,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": -0.18145925694631748
+    },
+    "spearman_tmax": {
+      "Electricity Price ($/kWh)": -0.08275008264784746,
+      "Gr-Ceramic Cost ($/cm\u00b3)": 0.07211617140116171,
+      "Hotspot Flux (W/cm\u00b2)": 0.5916495285953338,
+      "Coolant / Ambient Temp (\u00b0C)": 0.7239148421932751,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": -0.22380434484485648
+    },
+    "spearman_savings": {
+      "Electricity Price ($/kWh)": 0.3921043005310914,
+      "Gr-Ceramic Cost ($/cm\u00b3)": -0.14334098743740986,
+      "Hotspot Flux (W/cm\u00b2)": 0.7363282186772279,
+      "Coolant / Ambient Temp (\u00b0C)": 0.33186437671392305,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": 0.2558299262019702
+    }
+  },
+  "oat_tornado": {
+    "base_x_opt_mm": 1.9823659130328264,
+    "base_t_max_c": 82.07092870268937,
+    "rows": [
+      {
+        "parameter": "Electricity Price\n($0.06 \u2013 $0.18 /kWh)",
+        "x_opt_low_mm": 1.8274471716775456,
+        "x_opt_high_mm": 2.2163687414739126,
+        "x_opt_swing_mm": 0.38892156979636705,
+        "tmax_low_c": 82.40249528576237,
+        "tmax_high_c": 81.70080228370449,
+        "tmax_swing_c": 0.7016930020578798
+      },
+      {
+        "parameter": "Gr-Ceramic Cost\n($5.5 \u2013 $17 /cm\u00b3)",
+        "x_opt_low_mm": 2.2232543695571008,
+        "x_opt_high_mm": 1.7279307246623299,
+        "x_opt_swing_mm": 0.4953236448947709,
+        "tmax_low_c": 81.69195836318669,
+        "tmax_high_c": 82.65941183677492,
+        "tmax_swing_c": 0.9674534735882361
+      },
+      {
+        "parameter": "Hotspot Heat Flux\n(160 \u2013 240 W/cm\u00b2)",
+        "x_opt_low_mm": 1.4916546718308135,
+        "x_opt_high_mm": 2.483443872607786,
+        "x_opt_swing_mm": 0.9917892007769724,
+        "tmax_low_c": 75.95279522799943,
+        "tmax_high_c": 88.41882342892751,
+        "tmax_swing_c": 12.46602820092808
+      },
+      {
+        "parameter": "Coolant / Ambient Temp\n(25 \u2013 39 \u00b0C)",
+        "x_opt_low_mm": 1.7255472296196674,
+        "x_opt_high_mm": 2.279400782960991,
+        "x_opt_swing_mm": 0.5538535533413236,
+        "tmax_low_c": 75.16040811859904,
+        "tmax_high_c": 89.1361939255064,
+        "tmax_swing_c": 13.975785806907368
+      },
+      {
+        "parameter": "Gr-Ceramic k_\u2225\n(1000 \u2013 1500 W/m\u00b7K)",
+        "x_opt_low_mm": 2.223923109603118,
+        "x_opt_high_mm": 1.8582947311048332,
+        "x_opt_swing_mm": 0.36562837849828456,
+        "tmax_low_c": 84.87490892461072,
+        "tmax_high_c": 80.4249371293656,
+        "tmax_swing_c": 4.449971795245119
+      }
+    ]
+  }
+}

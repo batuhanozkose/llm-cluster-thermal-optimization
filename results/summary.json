@@ -1,0 +1,399 @@
+{
+  "config": {
+    "gpu_tdp_w": 700.0,
+    "die_area_mm2": 814.0,
+    "hotspot_flux_w_cm2": 200.0,
+    "spreader_area_mm2": 2500.0,
+    "coolant_inlet_w32_c": 32.0,
+    "t_limit_c": 83.0,
+    "n_gpus": 1024,
+    "lifetime_years": 4.0,
+    "utilization": 0.85,
+    "x_max_mm": 3.0,
+    "electricity_price_usd_kwh": 0.1,
+    "grid_carbon_intensity_kg_kwh": 0.4
+  },
+  "headline_savings_gr_vs_cu": {
+    "cost_savings_per_gpu_usd": 78.93165935177831,
+    "cost_savings_pct": 23.392168704933127,
+    "cluster_cost_savings_usd": 80826.01917622099,
+    "cluster_cooling_energy_saved_mwh": 1469.8831205209501,
+    "cooling_energy_saved_pct": 44.02455079812862,
+    "cluster_co2_saved_tonnes": 587.95324820838,
+    "cluster_water_saved_million_l": 13.525237840458516,
+    "water_saved_pct": 38.62088819519065,
+    "tmax_reduction_at_opt_c": 8.15260667789849
+  },
+  "fig1_2d_fvm_comparison": {
+    "x_eval_mm": 2.5,
+    "copper_fvm_tmax_c": 91.98903864064607,
+    "copper_fvm_dt_hotspot_k": 41.77862004965169,
+    "graphene_fvm_tmax_c": 82.53041251064468,
+    "graphene_fvm_dt_hotspot_k": 31.845775375649282,
+    "peak_reduction_c": 9.458626130001392,
+    "copper_energy_err": 2.82430586854129e-13,
+    "graphene_energy_err": 5.184119800105691e-13
+  },
+  "fig4_percolation_design": {
+    "phi_design": 0.3,
+    "k_par_300": 1284.1169328761061,
+    "k_perp_300": 239.9251818755852,
+    "k_par_360": 1099.7665687579556,
+    "k_perp_360": 216.93428475074307,
+    "umklapp_drop_pct_300_to_360": 14.356197585935659,
+    "rho_e_design_ohm_cm": 2926990217.7634892,
+    "mech_design": 0.9399757282174821
+  },
+  "bare_spreader_verification": {
+    "copper": {
+      "analytical_dt_k": 44.42182934259654,
+      "fvm_const_k_dt_k": 44.4289660139284,
+      "rel_diff_pct": 0.016065685356682242,
+      "energy_balance_rel_err": 2.980544065524425e-12
+    },
+    "graphene_ceramic": {
+      "analytical_dt_k": 34.19031095190825,
+      "fvm_const_k_dt_k": 34.20956613040329,
+      "rel_diff_pct": 0.056317646604972134,
+      "energy_balance_rel_err": 6.947889882472477e-13
+    }
+  },
+  "material_comparison": [
+    {
+      "material_key": "aluminum",
+      "material_name": "Aluminum (Pure Al)",
+      "k_parallel_300k_w_mk": 237.0,
+      "k_perp_300k_w_mk": 237.0,
+      "x_opt_unconstrained_mm": 2.5116563142316326,
+      "x_opt_constrained_mm": 2.5116563142316326,
+      "is_constrained": false,
+      "constraint_cost_penalty_usd": 0.0,
+      "t_max_analytical_c": 104.148908494389,
+      "t_max_2d_fvm_c": 104.63274943594206,
+      "dt_hotspot_2d_fvm_k": 52.158223403992,
+      "t_in_req_c": 12.0,
+      "pue": 1.3725652963633408,
+      "wue_l_per_kwh_it": 2.2094880240763994,
+      "capex_usd": 6.130245341404235,
+      "cooling_opex_usd": 693.3587350820017,
+      "reliability_opex_usd": 0.0,
+      "throttling_penalty_usd": 727.1556751837451,
+      "total_cost_usd": 1426.644655607151
+    },
+    {
+      "material_key": "copper",
+      "material_name": "Pure Copper (OFHC Cu)",
+      "k_parallel_300k_w_mk": 401.0,
+      "k_perp_300k_w_mk": 401.0,
+      "x_opt_unconstrained_mm": 5.6846241550563334,
+      "x_opt_constrained_mm": 2.9999349389338152,
+      "is_constrained": true,
+      "constraint_cost_penalty_usd": 39.37325848286764,
+      "t_max_analytical_c": 90.22353538058786,
+      "t_max_2d_fvm_c": 91.04381915064295,
+      "dt_hotspot_2d_fvm_k": 40.466821387373386,
+      "t_in_req_c": 24.776464619412145,
+      "pue": 1.1963892329181356,
+      "wue_l_per_kwh_it": 1.6403693034327038,
+      "capex_usd": 11.374926806300543,
+      "cooling_opex_usd": 326.05278392636257,
+      "reliability_opex_usd": 0.0,
+      "throttling_penalty_usd": 0.0,
+      "total_cost_usd": 337.4277107326631
+    },
+    {
+      "material_key": "graphene_ceramic",
+      "material_name": "Graphene-Ceramic (AlN/h-BN)",
+      "k_parallel_300k_w_mk": 1284.1169328761061,
+      "k_perp_300k_w_mk": 239.9251818755852,
+      "x_opt_unconstrained_mm": 1.9823659130328264,
+      "x_opt_constrained_mm": 1.9823659130328264,
+      "is_constrained": false,
+      "constraint_cost_penalty_usd": 0.0,
+      "t_max_analytical_c": 82.07092870268937,
+      "t_max_2d_fvm_c": 83.22717134553346,
+      "dt_hotspot_2d_fvm_k": 33.0451472144901,
+      "t_in_req_c": 32.929071297310635,
+      "pue": 1.1275395756292874,
+      "wue_l_per_kwh_it": 1.0068441087657316,
+      "capex_usd": 69.08119043452962,
+      "cooling_opex_usd": 182.50951043798852,
+      "reliability_opex_usd": 6.9053505083666895,
+      "throttling_penalty_usd": 0.0,
+      "total_cost_usd": 258.4960513808848
+    },
+    {
+      "material_key": "vapor_chamber",
+      "material_name": "Copper-Water Vapor Chamber",
+      "k_parallel_300k_w_mk": 2466.326603724919,
+      "k_perp_300k_w_mk": 228.67946312812666,
+      "x_opt_unconstrained_mm": 2.572767395415404,
+      "x_opt_constrained_mm": 2.572767395415404,
+      "is_constrained": false,
+      "constraint_cost_penalty_usd": 0.0,
+      "t_max_analytical_c": 73.82558596187647,
+      "t_max_2d_fvm_c": 74.33904225534724,
+      "dt_hotspot_2d_fvm_k": 24.293195218127266,
+      "t_in_req_c": 41.17441403812353,
+      "pue": 1.1067632053684213,
+      "wue_l_per_kwh_it": 0.5203601144083958,
+      "capex_usd": 55.582139163323234,
+      "cooling_opex_usd": 139.1932716085144,
+      "reliability_opex_usd": 129.36636959473262,
+      "throttling_penalty_usd": 0.0,
+      "total_cost_usd": 324.1417803665703
+    },
+    {
+      "material_key": "cvd_diamond",
+      "material_name": "CVD Synthetic Diamond",
+      "k_parallel_300k_w_mk": 1800.0,
+      "k_perp_300k_w_mk": 1800.0,
+      "x_opt_unconstrained_mm": 0.5790374342785116,
+      "x_opt_constrained_mm": 0.5790374342785116,
+      "is_constrained": false,
+      "constraint_cost_penalty_usd": 0.0,
+      "t_max_analytical_c": 84.09638991211756,
+      "t_max_2d_fvm_c": 85.33676318885892,
+      "dt_hotspot_2d_fvm_k": 37.60664527279232,
+      "t_in_req_c": 30.90361008788244,
+      "pue": 1.1389826844824344,
+      "wue_l_per_kwh_it": 1.1711603877285408,
+      "capex_usd": 279.2352944265907,
+      "cooling_opex_usd": 206.36701922373769,
+      "reliability_opex_usd": 0.0,
+      "throttling_penalty_usd": 0.0,
+      "total_cost_usd": 485.60231365032837
+    }
+  ],
+  "cluster_green_ai_1024gpu": [
+    {
+      "material": "aluminum",
+      "label": "Aluminum (Al)",
+      "x_opt_mm": 2.5116563142316326,
+      "cluster_cost_kusd": 1460.8841273417227,
+      "cluster_e_cool_mwh": 7099.993447239697,
+      "cluster_co2_cool_tonnes": 2839.9973788958787,
+      "cluster_water_ml": 47.17073809035678,
+      "pue": 1.3725652963633408,
+      "wue_l_per_kwh_it": 2.2094880240763994,
+      "t_max_c": 104.148908494389
+    },
+    {
+      "material": "copper",
+      "label": "Copper (Cu)",
+      "x_opt_mm": 2.9999349389338152,
+      "cluster_cost_kusd": 345.525975790247,
+      "cluster_e_cool_mwh": 3338.7805074059524,
+      "cluster_co2_cool_tonnes": 1335.512202962381,
+      "cluster_water_ml": 35.02052509020954,
+      "pue": 1.1963892329181356,
+      "wue_l_per_kwh_it": 1.6403693034327038,
+      "t_max_c": 90.22353538058786
+    },
+    {
+      "material": "graphene_ceramic",
+      "label": "Graphene-Ceramic",
+      "x_opt_mm": 1.9823659130328264,
+      "cluster_cost_kusd": 264.69995661402606,
+      "cluster_e_cool_mwh": 1868.8973868850023,
+      "cluster_co2_cool_tonnes": 747.558954754001,
+      "cluster_water_ml": 21.495287249751023,
+      "pue": 1.1275395756292874,
+      "wue_l_per_kwh_it": 1.0068441087657316,
+      "t_max_c": 82.07092870268937
+    },
+    {
+      "material": "vapor_chamber",
+      "label": "Vapor Chamber",
+      "x_opt_mm": 2.572767395415404,
+      "cluster_cost_kusd": 331.92118309536795,
+      "cluster_e_cool_mwh": 1425.3391012711875,
+      "cluster_co2_cool_tonnes": 570.135640508475,
+      "cluster_water_ml": 11.109257168156427,
+      "pue": 1.1067632053684213,
+      "wue_l_per_kwh_it": 0.5203601144083958,
+      "t_max_c": 73.82558596187647
+    },
+    {
+      "material": "cvd_diamond",
+      "label": "CVD Diamond",
+      "x_opt_mm": 0.5790374342785116,
+      "cluster_cost_kusd": 497.25676917793623,
+      "cluster_e_cool_mwh": 2113.198276851074,
+      "cluster_co2_cool_tonnes": 845.2793107404295,
+      "cluster_water_ml": 25.003303620274995,
+      "pue": 1.1389826844824344,
+      "wue_l_per_kwh_it": 1.1711603877285408,
+      "t_max_c": 84.09638991211756
+    }
+  ],
+  "grid_convergence": [
+    {
+      "material": "copper",
+      "mesh_level": "Coarse",
+      "nr": 38,
+      "nz": 20,
+      "n_cells": 760,
+      "t_max_c": 92.00822231070981,
+      "dt_hotspot_k": 41.507038575134004,
+      "energy_balance_rel_err": 2.6618961003675527e-13,
+      "iterations": 5
+    },
+    {
+      "material": "copper",
+      "mesh_level": "Medium",
+      "nr": 76,
+      "nz": 40,
+      "n_cells": 3040,
+      "t_max_c": 91.99143724720756,
+      "dt_hotspot_k": 41.73936552017733,
+      "energy_balance_rel_err": 1.8027484267284826e-14,
+      "iterations": 5
+    },
+    {
+      "material": "copper",
+      "mesh_level": "Fine",
+      "nr": 152,
+      "nz": 80,
+      "n_cells": 12160,
+      "t_max_c": 91.9870491012573,
+      "dt_hotspot_k": 41.80991503804921,
+      "energy_balance_rel_err": 2.692753956320563e-13,
+      "iterations": 5
+    },
+    {
+      "material": "graphene_ceramic",
+      "mesh_level": "Coarse",
+      "nr": 38,
+      "nz": 20,
+      "n_cells": 760,
+      "t_max_c": 82.55345799941881,
+      "dt_hotspot_k": 31.650301777873608,
+      "energy_balance_rel_err": 1.598112118829574e-13,
+      "iterations": 6
+    },
+    {
+      "material": "graphene_ceramic",
+      "mesh_level": "Medium",
+      "nr": 76,
+      "nz": 40,
+      "n_cells": 3040,
+      "t_max_c": 82.53308655104598,
+      "dt_hotspot_k": 31.817106502287118,
+      "energy_balance_rel_err": 7.919100296151425e-13,
+      "iterations": 6
+    },
+    {
+      "material": "graphene_ceramic",
+      "mesh_level": "Fine",
+      "nr": 152,
+      "nz": 80,
+      "n_cells": 12160,
+      "t_max_c": 82.52785840221537,
+      "dt_hotspot_k": 31.869599960135815,
+      "energy_balance_rel_err": 1.854394733007731e-12,
+      "iterations": 6
+    }
+  ],
+  "monte_carlo_summary": {
+    "n_samples": 10000,
+    "seed": 42,
+    "x_max_mm": 3.0,
+    "x_opt_unc_mean_mm": 1.7651628949089289,
+    "x_opt_unc_std_mm": 0.5250063509372536,
+    "x_opt_unc_median_mm": 1.8044158670238384,
+    "x_opt_unc_p05_mm": 0.8488041692211692,
+    "x_opt_unc_p95_mm": 2.557475059194037,
+    "prob_hit_xmax_constraint": 0.0007,
+    "prob_hit_2mm_ihs_constraint": 0.3629,
+    "prob_cu_hit_xmax_constraint": 0.9971,
+    "prob_positive_cost_savings_vs_cu": 0.7566,
+    "savings_vs_cu_mean_usd": 81.42749924113377,
+    "savings_vs_cu_std_usd": 152.8381060070617,
+    "savings_vs_cu_p05_usd": -30.64273628756768,
+    "savings_vs_cu_p95_usd": 272.73943919838115,
+    "tmax_gr_mean_c": 83.67944738599286,
+    "tmax_gr_std_c": 5.49816490272034,
+    "tmax_cu_mean_c": 89.94647502998406,
+    "delta_tmax_mean_c": 6.2670276439912085,
+    "spearman_x_opt": {
+      "Electricity Price ($/kWh)": 0.29530821726118,
+      "Gr-Ceramic Cost ($/cm\u00b3)": -0.23892790106027917,
+      "Hotspot Flux (W/cm\u00b2)": 0.7385929219457134,
+      "Coolant / Ambient Temp (\u00b0C)": 0.4469429664426629,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": -0.18145925694631748
+    },
+    "spearman_tmax": {
+      "Electricity Price ($/kWh)": -0.08275008264784746,
+      "Gr-Ceramic Cost ($/cm\u00b3)": 0.07211617140116171,
+      "Hotspot Flux (W/cm\u00b2)": 0.5916495285953338,
+      "Coolant / Ambient Temp (\u00b0C)": 0.7239148421932751,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": -0.22380434484485648
+    },
+    "spearman_savings": {
+      "Electricity Price ($/kWh)": 0.3921043005310914,
+      "Gr-Ceramic Cost ($/cm\u00b3)": -0.14334098743740986,
+      "Hotspot Flux (W/cm\u00b2)": 0.7363282186772279,
+      "Coolant / Ambient Temp (\u00b0C)": 0.33186437671392305,
+      "Gr-Ceramic k_\u2225 (W/m\u00b7K)": 0.2558299262019702
+    }
+  },
+  "extended_scenarios": {
+    "regional_carbon": [
+      {
+        "region": "Nordic / Hydro-Nuclear",
+        "grid_ci_kg_kwh": 0.08,
+        "elec_price_usd_kwh": 0.07,
+        "cu_cost_kusd": 245.36256056806846,
+        "gr_cost_kusd": 208.286392132507,
+        "savings_kusd": 37.07616843556147,
+        "co2_saved_tonnes": 115.62506065648617,
+        "water_saved_ml": 13.127528907169484
+      },
+      {
+        "region": "European Union Average",
+        "grid_ci_kg_kwh": 0.25,
+        "elec_price_usd_kwh": 0.14,
+        "cu_cost_kusd": 479.0771960864852,
+        "gr_cost_kusd": 338.9796248829693,
+        "savings_kusd": 140.09757120351586,
+        "co2_saved_tonnes": 373.0289702645294,
+        "water_saved_ml": 13.895496671093142
+      },
+      {
+        "region": "United States Average (Baseline)",
+        "grid_ci_kg_kwh": 0.4,
+        "elec_price_usd_kwh": 0.1,
+        "cu_cost_kusd": 345.525975790247,
+        "gr_cost_kusd": 264.69995661402606,
+        "savings_kusd": 80.82601917622098,
+        "co2_saved_tonnes": 587.95324820838,
+        "water_saved_ml": 13.525237840458516
+      },
+      {
+        "region": "Coal-Intensive Grid",
+        "grid_ci_kg_kwh": 0.7,
+        "elec_price_usd_kwh": 0.09,
+        "cu_cost_kusd": 312.1381707161875,
+        "gr_cost_kusd": 245.97546050637578,
+        "savings_kusd": 66.16271020981172,
+        "co2_saved_tonnes": 1023.8469476218813,
+        "water_saved_ml": 13.406745565190835
+      }
+    ],
+    "b200_1000w_scenario": {
+      "copper_x_con_mm": 2.9999349389338152,
+      "copper_total_cost_usd": 945.5904277604656,
+      "copper_tmax_c": 101.20498093520371,
+      "graphene_x_con_mm": 2.5786685082859004,
+      "graphene_total_cost_usd": 599.3939789923998,
+      "graphene_tmax_c": 90.93449753835095,
+      "savings_per_gpu_usd": 346.1964487680658
+    },
+    "copper_xmax_4mm_check": {
+      "x_con_mm": 3.999945429353237,
+      "total_cost_usd": 310.1392794012845,
+      "cost_penalty_usd": 12.084827151489037
+    }
+  }
+}
